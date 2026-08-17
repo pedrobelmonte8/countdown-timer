@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background-image: url("../../images/bg-stars.svg");
+  background-color: #231c2b;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  font-family: "Red Hat Text", sans-serif;
+  font-weight: 500;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+main > .launch-countdown__tittle {
+  padding: 8rem 2rem 4rem 2rem;
+  text-transform: uppercase;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+}
+main > .launch-countdown__board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+main > .launch-countdown__board > .flip-digit {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fb6087;
+  font-weight: 700;
+  font-size: 2rem;
+}
+main > .launch-countdown__board > .flip-digit > .flip-digit__top {
+  background: #343650;
+  padding: 1.2rem 1rem 1rem 1rem;
+  border-radius: 5px;
+  position: relative;
+  height: 0.75rem;
+  overflow: hidden;
+  line-height: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+main > .launch-countdown__board > .flip-digit > .flip-digit__bottom {
+  background: #4a4d72;
+  padding: 1rem 1rem 1.2rem 1rem;
+  border-radius: 5px;
+  position: relative;
+  height: 0.75rem;
+  overflow: hidden;
+  line-height: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+}
+main > .launch-countdown__board > .flip-digit > .launch-countdown_subtext {
+  text-transform: uppercase;
+  color: #61626b;
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+footer {
+  background-image: url(../../images/pattern-hills.svg);
+  background-repeat: repeat-x;
+  background-position: right;
+  background-size: cover;
+  min-height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  padding-bottom: 3rem;
+}
+.social-links {
+  display: flex;
+  gap: 2rem;
+}
