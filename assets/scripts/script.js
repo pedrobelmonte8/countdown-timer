@@ -49,6 +49,6 @@ function iniciarCuentaRegresiva(fechaLanzamiento, onFinish) {
   return intervalo;
 }
 
-iniciarCuentaRegresiva("2026-09-01T10:00:00", () => {
-  console.log("¡Producto lanzado!");
+iniciarCuentaRegresiva("2027-05-22T10:00:00", () => {
+  console.log("Congratulations to me!");
 });
