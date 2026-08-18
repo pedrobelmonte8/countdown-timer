@@ -46,7 +46,6 @@ main > .launch-countdown__board > .flip-digit {
   color: #fb6087;
   font-weight: 700;
   font-size: 2rem;
-  
 }
 main > .launch-countdown__board > .flip-digit > .flip-digit__top {
   background: #343650;
@@ -73,7 +72,6 @@ main > .launch-countdown__board > .flip-digit > .flip-digit__bottom {
   align-items: flex-end;
   justify-content: center;
   min-width: 77px;
-
 }
 main > .launch-countdown__board > .flip-digit > .launch-countdown_subtext {
   text-transform: uppercase;
@@ -98,4 +96,10 @@ footer {
 .social-links {
   display: flex;
   gap: 2rem;
+}
+
+.social-link:hover{
+  filter: invert(62%) sepia(75%) saturate(3621%) hue-rotate(310deg)
+      brightness(101%) contrast(97%);
+  cursor: pointer;
 }
